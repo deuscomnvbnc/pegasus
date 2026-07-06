@@ -1,0 +1,13 @@
+# Testing dependencies for AI Travel Agent
+pytest>=7.0.0
+pytest-mock>=3.10.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.21.0
+
+# Mocking and testing utilities
+unittest-mock>=1.0.0
+responses>=0.23.0
+
+# Optional: for more advanced testing
+pytest-xdist>=3.0.0  # for parallel test execution
+pytest-html>=3.1.0   # for HTML test reports

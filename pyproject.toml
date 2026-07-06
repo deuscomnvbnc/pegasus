@@ -1,0 +1,20 @@
+[project]
+name = "ai-travel-agent"
+version = "0.1.1"
+description = ""
+authors = [{ name = "Raunaq" }]
+requires-python = "~=3.11"
+readme = "README.md"
+dependencies = [
+    "python-dotenv>=1.0.1,<2",
+    "langchain>=0.2.0,<0.3",
+    "langchain-openai>=0.1.0,<0.2",
+    "langgraph>=0.2.0,<0.3",
+    "grandalf>=0.8,<0.9",
+    "sendgrid>=6.11.0,<7",
+    "streamlit>=1.38.0,<2",
+    "serpapi>=0.1.5,<0.2",
+    "pytest>=8.4.2",
+    "streamlit-float>=0.3.5",
+]
+

@@ -1,0 +1,12 @@
+# Core dependencies for deployment
+python-dotenv>=1.0.1,<2
+langchain>=0.2.0,<0.3
+langchain-openai>=0.1.0,<0.2
+langgraph>=0.2.0,<0.3
+grandalf>=0.8,<0.9
+sendgrid>=6.11.0,<7
+streamlit>=1.38.0,<2
+serpapi>=0.1.5,<0.2
+beautifulsoup4>=4.12.0,<5
+lxml>=4.9.0,<5
+streamlit-float>=0.0.3,<0.1
